@@ -1,7 +1,7 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 11,
+  "versionName": "1.2.0",
+  "versionCode": 12,
   "forceUpdate": true,
-  "changelog": "• New Home with Movies\n• Improve app UI & clean home feed layout\n• Improve landscape player & controls\n• Bug fixes & performance improvements",
+  "changelog": "• Add new MX Player provider\\n• Add custom DNS (DNS over HTTPS) & speed test\\n• Improve video player & controls\\n• Add New content Categories\\n• Add notifications for updates & new releases\\n• Bug fixes & performance improvements",
   "downloadUrl": "https://github.com/cashrocket121-cmyk/cinewav-updates/releases/download/v1.1.0/CineWav.apk"
 }
