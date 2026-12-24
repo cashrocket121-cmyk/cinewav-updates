@@ -1,7 +1,7 @@
 {
-  "versionName": "1.2.0",
-  "versionCode": 12,
+  "versionName": "1.2.1",
+  "versionCode": 13,
   "forceUpdate": true,
-  "changelog": "• Add new MX Player provider\\n• Add custom DNS (DNS over HTTPS) & speed test\\n• Improve video player & controls\\n• Add New content Categories\\n• Add notifications for updates & new releases\\n• Bug fixes & performance improvements",
-  "downloadUrl": "https://github.com/cashrocket121-cmyk/cinewav-updates/releases/download/v1.2.0/CineWav.apk"
+  "changelog": "• Add new Music providers\n• Add custom DNS (DNS over HTTPS) & speed test\n• Improve video player & controls\\n• Add New content Categories\n• Add notifications for updates & new releases\n• Bug fixes & performance improvements",
+  "downloadUrl": "https://github.com/cashrocket121-cmyk/cinewav-updates/releases/download/v1.2.1/CineWav.apk"
 }
